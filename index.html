@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Yashwanth Gowda, robotics engineer: robot city</title>
+<meta name="description" content="Drive a rover around a small 3D city where every lot is one of Yashwanth Gowda's robotics, machine learning, web and security projects. Follows your local day and night. A simple page view is included.">
+<meta property="og:title" content="Yashwanth Gowda's robot city">
+<meta property="og:description" content="A 3D city you can drive around. Every lot is a project.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yashwanthgowdanm.github.io/robot-city/">
+<meta property="og:image" content="https://yashwanthgowdanm.github.io/robot-city/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#3b2850">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="title">
+<a class="skip" href="#projects">Skip to all projects</a>
+
+<header>
+  <a class="brand" href="#city">Yashwanth Gowda</a>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a><a href="#story">Story</a><a href="#study">Study</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+  <button id="view" type="button">Simple view</button>
+</header>
+
+<main id="city" aria-label="City view">
+  <canvas id="world" aria-label="3D city with one lot for each project. Every project is also listed in the simple view."></canvas>
+
+  <section id="intro">
+    <h1>Yashwanth Gowda</h1>
+    <p class="role">Robotics engineer</p>
+    <p>I build robots that find things and pick them up. This city holds my ideas and my projects, each on a lot of the same size.</p>
+    <div class="acts">
+      <button id="drive" class="main" type="button">Start driving</button>
+      <a class="btn" href="#projects">See my projects</a>
+      <a class="btn" href="https://yashwanthgowdanm.github.io/portfolio/Yashwanth_Gowda_CV.pdf">Open CV (PDF)</a>
+    </div>
+    <p class="small">Open to roles in the US and India. MS in Robotics, Arizona State University.</p>
+  </section>
+
+  <div id="hud" hidden>
+    <div id="top"><p id="count" role="status"></p><button id="next" type="button">Next stop</button><button id="clock" type="button"><i></i><span></span></button><p id="area"></p><button id="back" class="main" type="button" hidden>Back to the rover</button></div>
+    <div id="zoom"><button type="button" aria-label="Zoom in">+</button><button type="button" aria-label="Zoom out">−</button></div>
+    <canvas id="plan" width="308" height="188" role="img" aria-label="City plan. Click a lot to drive there."></canvas>
+    <p id="tip"></p>
+    <div id="pad" hidden aria-hidden="true"><i></i></div>
+  </div>
+  <div id="prompt" hidden><span id="pname"></span><button id="popen" class="main" type="button">Open project</button></div>
+  <aside id="panel" hidden tabindex="-1" aria-labelledby="ptitle"></aside>
+  <p id="load" role="status"><span>Building the city</span></p>
+</main>
+
+<main id="page" hidden>
+  <section id="projects">
+    <div class="wrap">
+      <p id="note" hidden>The 3D city needs WebGL, which isn't available here, so this is the simple view. Nothing is missing from it.</p>
+      <h2>My ideas and projects</h2>
+      <p class="lede">In four groups, all shown at the same size. Open any one for the full story.</p>
+      <div class="filters" role="group" aria-label="Show"></div>
+      <div id="groups"></div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <h2>Story so far</h2>
+      <ol class="jobs">
+        <li><p class="when">Aug 2026 to now</p><div><h3>Technology Support Consultant, part-time</h3><p class="where">NoFak TolPods Inc., Phoenix, remote. Early-stage startup, under NDA</p><ul><li>Design and prototype mechanical and robotic parts of an automated product, from concept through CAD, simulation and build planning.</li><li>Develop mechanisms for comfort, ergonomics and material handling, from user and safety needs through to design reviews.</li><li>Specify sensing, load measurement and control logic to cut manual servicing.</li><li>Model parts in CAD and Blender to check fit, motion and manufacturability before building.</li></ul></div></li>
+        <li><p class="when">Feb 2026 to now</p><div><h3>Research Assistant, NICE Lab</h3><p class="where">Arizona State University, with Prof. Zhe Xu</p><ul><li>Built autonomous bottle grasping on a Stretch 3. It succeeded in 98 of 100 attempts.</li><li>Built data logging at 10 Hz for every grasp, in a format meant for OpenVLA training.</li><li>Built an autonomous hanger pickup with motor-current contact detection, then a scripted move to the rack.</li><li>Wrote Python control for the TetherIA Aero Hand, a 7-DOF robotic hand, and mounted it on the Stretch 3 over USB.</li><li>Tested joint-space planners on four grasp types: rolling dice, bottle grasping, card picking and teleoperation. Repeat trajectory errors fell by 25% across 20 test runs.</li><li>Building object detection and pick-and-place for a TurtleBot with an OpenMANIPULATOR-X arm (ongoing).</li></ul></div></li>
+        <li><p class="when">Mar 2022 to Jan 2023</p><div><h3>Governance, Risk and Compliance Intern</h3><p class="where">CyRAAC Services, Bengaluru</p><ul><li>Supported ISO 27001 governance, audit readiness and risk tracking for client teams.</li><li>Helped with security audits: organized evidence, reviewed controls and found gaps.</li><li>Used Microsoft Defender 365, KDMARC, SAFEScore.ai and Infosec IQ for phishing monitoring, patch tracking and awareness training.</li><li>Wrote up findings and followed fixes with technical and non-technical teams.</li></ul></div></li>
+        <li><p class="when">Jan 2019 to Jul 2024</p><div><h3>Office Assistant, part-time</h3><p class="where">Sapthagiri Group, Bengaluru</p><ul><li>Handled documents, meetings, data entry, inventory and vendors alongside full-time study.</li><li>Improved record keeping and purchasing communication across teams.</li></ul></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="study">
+    <div class="wrap">
+      <h2>Study and community</h2>
+      <div class="cols">
+        <div><h3>MS, Robotics and Autonomous Systems</h3><p class="where">Arizona State University, Tempe. Aug 2024 to May 2026. GPA 3.47/4.0, with 4.0 in the final semester</p><p>Modeling and Control of Robots, Multi-Robot Systems, Perception in Robotics, Reinforcement Learning for Robotics, Applied Machine Learning for Mechanical Engineers, Linear Algebra in Engineering, Experimentation and Deployment of Robotic Systems, Advanced System Modeling and Dynamics, Information Assurance and Security, Technology Innovation Lab.</p></div>
+        <div><h3>BE, Mechanical Engineering</h3><p class="where">Bangalore Institute of Technology, Bengaluru. Sep 2018 to Jul 2023. First class</p><p>Finite Element Methods, Design of Machine Elements, CAD/CAM, Heat Transfer, Fluid Mechanics, Mechanics of Materials, Additive Manufacturing, Thermodynamics, Kinematics of Machines, Control Engineering, Turbo Machines, Non-Destructive Testing, Metal Casting and Welding.</p></div>
+        <div><h3>Certifications</h3><ul><li><b>CATIA V5, Certificate of Competency.</b> Government Tool Room and Training Centre, Bengaluru, Sep 2021. Reg. No. ST160118399</li><li><b>Java with OOP, Certificate of Internship.</b> IC Solutions, Bengaluru, Aug 2020</li></ul></div>
+        <div><h3>Volunteering</h3><ul><li><b>International Students and Scholars Center,</b> ASU, 2025 to 2026</li><li><b>Southwest Robotics Symposium,</b> ASU, 2024</li><li><b>Social Impact Volunteer,</b> Cognition Social Innovation and Research Centre, Bengaluru, 2021 to 2022</li></ul></div>
+        <div><h3>Languages</h3><ul><li><b>English,</b> professional</li><li><b>Kannada,</b> native</li><li><b>Hindi,</b> fluent</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <dl>
+        <div><dt>Robots and hardware</dt><dd>Stretch 3, TetherIA Aero Hand (7-DOF), TurtleBot 4, OpenMANIPULATOR-X, Arduino, embedded systems, serial and USB integration, CAN (Vector CANalyzer), lidar, IMU, depth cameras</dd></div>
+        <div><dt>Robotics and control</dt><dd>ROS 2, ROS, Nav2, SLAM, sensor fusion, mobile and dexterous manipulation, trajectory planning, teleoperation, PID, joint-space control, inverse dynamics, Kalman filtering, multi-robot systems, Gazebo, RViz</dd></div>
+        <div><dt>Perception and learning</dt><dd>OpenCV, YOLO, computer vision, PyTorch, reinforcement learning, deep learning, anomaly detection</dd></div>
+        <div><dt>Programming</dt><dd>Python, C, C++, MATLAB, Simulink, JavaScript, Java, Linux, Bash, Git</dd></div>
+        <div><dt>Mechanical design</dt><dd>Mechanism design, design for manufacturing, prototyping, SolidWorks, CATIA V5, Solid Edge, Blender, ANSYS (FEA and CFD), CAD/CAM, CNC, additive manufacturing</dd></div>
+        <div><dt>Security and compliance</dt><dd>ISO 27001, NIST CSF, EU GDPR, MITRE ATT&amp;CK, risk assessment, security auditing, patch management, Microsoft Defender 365, KDMARC, SAFEScore.ai, Infosec IQ</dd></div>
+        <div><dt>Working with people</dt><dd>Requirements engineering, technical documentation, cross-functional work, project management, client communication, LaTeX, Microsoft Office</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap about">
+      <img src="img/profile.webp" alt="Yashwanth Gowda" width="640" height="640" loading="lazy">
+      <div>
+        <h2>Let's build robots that work</h2>
+        <p>I'm looking for a full-time role in manipulation, perception, robot software, or integration and test, in the US or India. I'm STEM OPT eligible in the US and an Indian citizen, based in Tempe, Arizona.</p>
+        <p class="mail"><a href="mailto:yashgangatkar@gmail.com">yashgangatkar@gmail.com</a></p>
+        <p class="acts"><a class="btn" href="https://yashwanthgowdanm.github.io/portfolio/Yashwanth_Gowda_CV.pdf">Open CV (PDF)</a><a class="btn" href="https://www.linkedin.com/in/nmyashwanthgowda">LinkedIn</a><a class="btn" href="https://github.com/yashwanthgowdanm">GitHub</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="more" aria-labelledby="mtitle"></dialog>
+<noscript><p style="position:fixed;inset:auto 0 0;z-index:99;background:#fff;color:#22182f;padding:20px">This site needs JavaScript for the city. The same work is listed at <a href="https://yashwanthgowdanm.github.io/portfolio/">yashwanthgowdanm.github.io/portfolio</a>.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
