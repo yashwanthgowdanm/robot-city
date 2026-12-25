@@ -1,7 +1,7 @@
 @font-face{font-family:Fig;src:url(fonts/fig.woff2);font-weight:300 900;font-display:swap}
 :root{color-scheme:light;--ink:#22182f;--soft:#5d5268;--line:#ddd5de;--red:#cf3129;--sun:#ffc46b;--dusk:#3b2850}
 *{box-sizing:border-box;min-width:0}
-html,body{height:100%}html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{height:100%}body{min-height:100%}html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Fig,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,h4{font-weight:800;letter-spacing:-.025em;line-height:1.08;margin:0;text-wrap:balance}
 p{margin:0}a{color:var(--red)}img{display:block;max-width:100%;height:auto}[hidden]{display:none!important}
